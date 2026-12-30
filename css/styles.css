@@ -1,28 +1,28 @@
 @font-face {
     font-family: 'Inter';
     src: url('/fonts/inter-regular.woff2') format('woff2');
-    font-weight: 400px;
+    font-weight: 400;
     font-style: normal;
     font-display: swap;
 }
 @font-face {
     font-family: 'Inter';
     src: url('/fonts/inter-bold.woff2') format('woff2');
-    font-weight: 700px;
+    font-weight: 700;
     font-style: normal;
     font-display: swap;
 }
 @font-face {
     font-family: 'Roboto Slab';
     src: url('/fonts/robotoslab-regular.woff2') format('woff2');
-    font-weight: 400px;
+    font-weight: 400;
     font-style: normal;
     font-display: swap;
 }
 @font-face {
     font-family: 'Roboto Slab';
     src: url('/fonts/robotoslab-bold.woff2') format('woff2');
-    font-weight: 700px;
+    font-weight: 700;
     font-style: normal;
     font-display: swap;
 }
@@ -97,8 +97,8 @@ a {
     align-content: center;
     gap: 12px;
     font-family: 'Roboto Slab', serif;
+    font-weight: bold;
     font-size: 20px;
-    font-weight: 700;
 }
 
 .navbar-links {
@@ -133,6 +133,7 @@ a {
 
 .navbar-link {
     font-size: 15px;
+    font-family: 'Inter', serif;
 }
 
 .navbar-link:hover {
@@ -471,6 +472,7 @@ a {
 .sell-card-title h2 {
     font-size: 2rem;
     font-family: 'Roboto Slab', serif;
+    font-weight: bold;
 }
 
 .sell-btn-div {
@@ -550,16 +552,12 @@ a {
 .review-header {
     font-family: 'Roboto Slab', serif;
     font-size: 40px;
-}
-
-.why-us-header {
     font-weight: bold;
 }
 
 .review-header {
     font-size: 28px;
     text-align: center;
-    font-weight: regular;
     margin-top: 10px;
     width: fit-content;
     border-bottom: 1px solid var(--bg-color);
@@ -597,7 +595,7 @@ a {
     padding: 15px 0;
     border-block-end: 1px solid var(--bg-color);
     font-size: 15px;
-    font-weight: 500px;
+    font-weight: 500;
     letter-spacing: -.016em;
     color: rgba(255, 255, 255, 0.4);
     cursor: pointer;
@@ -693,7 +691,7 @@ a {
 
 .review-q figcaption b {
     font-size: 14px;
-    font-weight: 620px;
+    font-weight: 620;
     letter-spacing: -.012em;
 }
 
@@ -1221,6 +1219,7 @@ a {
     margin-bottom: 0.45rem;
     font-family: 'Roboto Slab', serif;
     font-size: 1.25rem;
+    font-weight: bold;
     padding-bottom: 0.5rem;
     border-bottom: 1px solid var(--bg-color);
     width: fit-content;
@@ -1261,6 +1260,7 @@ a {
     margin-bottom: 0.65rem;
     font-family: 'Roboto Slab', serif;
     font-size: 1.5rem;
+    font-weight: bold;
     padding-bottom: 0.5rem;
     border-bottom: 1px solid var(--bg-color);
     width: fit-content;
